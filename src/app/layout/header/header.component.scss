@@ -1,0 +1,13 @@
+@use 'styles/tokens' as *;
+
+.headerContainer {
+  background-color: $primary-color;
+  color: $white;
+  padding: 20px;
+
+  .headerContent {
+    width: 90%;
+    max-width: 1400px;
+    margin: auto;
+  }
+}

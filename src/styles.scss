@@ -1,1 +1,13 @@
-/* You can add global styles to this file, and also import other style files */
+@use 'styles/variables' as *;
+@use 'styles/typography' as *;
+
+@import url('https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: $body-text-font;
+    font-size: $body-text-size;
+    line-height: 1.4;
+    margin: 0;
+    padding: 0;
+    color: $text-color;
+}
